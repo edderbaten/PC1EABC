@@ -16,7 +16,7 @@ public class PRUEAEDDEREAC {
     public static void main(String[] args) {
         System.out.println("hola mundo java");
         System.out.println("Quinto");
-        
+        System.out.println("Compu");
                 
                
     }
